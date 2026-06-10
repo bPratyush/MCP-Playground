@@ -13,12 +13,12 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://hardikcode-creator.github.io',
+  url: 'https://bPratyush.github.io',
   // Project site lives under the repo name, so assets must be served from
   // /MCP-Playground/. (For a root-domain host like Vercel/Netlify, set this to '/'.)
   baseUrl: '/MCP-Playground/',
 
-  organizationName: 'hardikcode-creator',
+  organizationName: 'bPratyush',
   projectName: 'MCP-Playground',
 
   onBrokenLinks: 'throw',
@@ -82,7 +82,7 @@ const config: Config = {
           label: 'Technical Doc',
         },
         {
-          href: 'https://github.com/hardikcode-creator/MCP-Playground',
+          href: 'https://github.com/bPratyush/MCP-Playground',
           label: 'GitHub',
           position: 'right',
         },
@@ -104,7 +104,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/hardikcode-creator/MCP-Playground',
+              href: 'https://github.com/bPratyush/MCP-Playground',
             },
             {
               label: 'Model Context Protocol',
