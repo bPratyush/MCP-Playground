@@ -118,4 +118,4 @@ passwords - fill them in locally and do not commit real secrets. See
 
 ## License
 
-[MIT](LICENSE) (c) 2026 hardikcode-creator.
+[MIT](LICENSE) (c) 2026.
