@@ -118,4 +118,4 @@ passwords - fill them in locally and do not commit real secrets. See
 
 ## License
 
-[MIT](LICENSE) (c) 2026.
+[MIT](LICENSE) (c) 2026
